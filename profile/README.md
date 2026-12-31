@@ -2,9 +2,20 @@
 
 和朋友自在聊天，换台设备或切回 AI 工作台也能接着聊。
 
-- **展示与 AI 工作台便捷安装**：[https://puresoft-org.github.io](https://puresoft-org.github.io)
-- **客户端下载（macOS · Windows · Android）**：[https://kr.puresoft.dpdns.org/chat/](https://kr.puresoft.dpdns.org/chat/)
+- **展示与 AI 工作台便捷安装门户**：[https://puresoft-org.github.io](https://puresoft-org.github.io)
+- **全平台安装包下载中心**：[https://kr.puresoft.dpdns.org/chat/](https://kr.puresoft.dpdns.org/chat/)
 - **Web 网页版直连**：[https://kr.puresoft.dpdns.org/chat/app/](https://kr.puresoft.dpdns.org/chat/app/)
+
+---
+
+## 全平台客户端与 Web 端
+
+| 平台 | 形态与系统要求 | 现网入口 |
+| :--- | :--- | :--- |
+| **macOS 桌面端** | `DMG` 桌面客户端（macOS 12.0+ · Apple Silicon / Intel） | [前往下载](https://kr.puresoft.dpdns.org/chat/) |
+| **Windows 桌面端** | `ZIP` 桌面客户端（Windows 10+ · x64） | [前往下载](https://kr.puresoft.dpdns.org/chat/) |
+| **Android 移动端** | `APK` 手机客户端（Android 7.0+ · arm64） | [前往下载](https://kr.puresoft.dpdns.org/chat/) |
+| **Web 网页版** | 免安装，浏览器直连即开即聊 | [打开网页版](https://kr.puresoft.dpdns.org/chat/app/) |
 
 ---
 
